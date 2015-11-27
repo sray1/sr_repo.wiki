@@ -7,3 +7,5 @@ __Section:__
 * Let see if this works
 
 [Link to some code in repo](../blob/master/python_cheat_sheet.ipynb)
+
+[new page]
